@@ -22,13 +22,14 @@ const CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:5173';
 // Core middleware
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://hire-sphere-remote-interview-platform-a3ys43nuh.vercel.app"
-];
+  process.env.CLIENT_URL
+].filter(Boolean);
 
 app.use(cors({
   origin: allowedOrigins,
   credentials: true
 }));
+
 app.use(express.json({ limit: '20mb' })); // raised for base64 PDF uploads
 
 // Health check
