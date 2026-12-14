@@ -322,4 +322,5 @@ All AI calls use Groq's `llama-3.1-8b-instant` via raw HTTPS (no SDK) — same p
 
 ## 📄 License
 
-MIT
+
+This project is licensed under the MIT License, allowing anyone to use, modify, distribute, and reuse the code with proper attribution.
