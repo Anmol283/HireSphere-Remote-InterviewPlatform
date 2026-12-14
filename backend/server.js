@@ -48,7 +48,10 @@ app.use('/api/ai', aiRoutes);
 
 // Socket.io
 const io = new Server(server, {
-  cors: { origin: CLIENT_URL, credentials: true },
+  cors: {
+    origin: allowedOrigins,
+    credentials: true
+  }
 });
 // Expose io so REST controllers (e.g. codeController) can broadcast to rooms.
 app.set('io', io);
